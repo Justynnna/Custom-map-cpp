@@ -1,0 +1,22 @@
+# Compiled Binaries
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.obj
+*.so
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Build directories
+build/
+cmake-build-debug/
+cmake-build-release/
